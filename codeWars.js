@@ -1,9 +1,9 @@
-function paperwork(n, m) {
-  if (n < 0 || m < 0){
-    return 0;
-  }else{
-    return (n * m);
+function isTriangle(a,b,c){
+  if( a <= 0|| b <= 0|| c <= 0){
+    return false;
+  } if ((a + b) > c && (a + c) > b && (b + c) > a){
+    return true;
+  } else {
+    return false;
   }
-  
 }
-console.log(paperwork(6, 5));
