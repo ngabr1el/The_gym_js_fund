@@ -7,3 +7,4 @@ function isTriangle(a,b,c){
     return false;
   }
 }
+console.log(isTriangle(2,6,8));
