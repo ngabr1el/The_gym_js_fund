@@ -1,4 +1,5 @@
-function divisibleBy(numbers, divisor){
-    return numbers.filter(number => number % divisor === 0);
+function hero(bullets, dragons){
+ return bullets >= dragons * 2 ? true : false;
+ 
 }
-console.log(divisibleBy([13, 2, 3, 23, 12, 34], 3));
+console.log(hero(4, 7));
