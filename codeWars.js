@@ -1,5 +1,7 @@
-const binaryArrayToNumber = arr => {
-  let binaryToString = arr.join('');
-  return parseInt(binaryToString, 2);
-};
-console.log(binaryArrayToNumber([1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1]));
+//The Set method only stores unique values
+
+function distinct(a) {
+  const sorted = [...new Set(a)];
+  return sorted;
+}
+console.log(distinct([1, 2, 2, 3, 4, 1, 5, 2]));
