@@ -1,7 +1,7 @@
-//The Set method only stores unique values
+//ReplaceALL method removes all the spaces
 
-function distinct(a) {
-  const sorted = [...new Set(a)];
-  return sorted;
+function noSpace(x){
+ let results = x.replaceAll(" ", "");
+  return results;
 }
-console.log(distinct([1, 2, 2, 3, 4, 1, 5, 2]));
+console.log(noSpace("How are you my friend? How do you do my friend"));
